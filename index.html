@@ -1,0 +1,16 @@
+<!DOCTYPE html><html><head><meta charset='UTF-8'><meta name='viewport' content='width=device-width,initial-scale=1'>
+<title>Happy Birthday Kimi</title>
+<script src='https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js'></script>
+<style>
+body{margin:0;display:flex;justify-content:center;align-items:center;min-height:100vh;background:linear-gradient(135deg,#ff5f8f,#ffd1dc);font-family:Arial;overflow:hidden}
+.card{width:90%;max-width:360px;background:#ffffff22;backdrop-filter:blur(10px);padding:24px;border-radius:20px;text-align:center;color:#fff;box-shadow:0 10px 30px #0004}
+h1{animation:g 1.5s infinite alternate}@keyframes g{from{text-shadow:0 0 8px #fff}to{text-shadow:0 0 20px gold}}
+button{padding:12px 22px;border:none;border-radius:30px;background:#fff;color:#ff4d7a;font-weight:bold}
+.heart{position:fixed;bottom:-20px;animation:f 7s linear infinite}
+@keyframes f{to{transform:translateY(-110vh);opacity:0}}
+</style></head><body>
+<div class='card'><h1>🎂 Happy Birthday Kimi ❤️</h1><p>Wishing you endless happiness, love, laughter, success, and beautiful memories. May every dream of yours come true. Thank you for making life brighter. Happy Birthday, Kimi! 💖</p><button onclick='c()'>Celebrate 🎉</button></div>
+<script>
+function c(){confetti({particleCount:300,spread:180});}
+c();setInterval(()=>{let h=document.createElement('div');h.className='heart';h.textContent='💖';h.style.left=Math.random()*100+'vw';h.style.fontSize=(20+Math.random()*18)+'px';h.style.animationDuration=(4+Math.random()*4)+'s';document.body.appendChild(h);setTimeout(()=>h.remove(),8000)},300);
+</script></body></html>
